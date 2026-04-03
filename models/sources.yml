@@ -1,0 +1,9 @@
+version: 2
+ 
+sources:
+  - name: te_cc_telemetry_db
+    database: te_cc_telemetry_db
+    schema: raw_data
+    tables:
+      - name: CC_UNITY_ANALYTICS_EVENTS_RAW
+        
